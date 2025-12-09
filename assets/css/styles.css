@@ -1,0 +1,115 @@
+/* Custom Styles for Tourism Management System */
+
+/* Color Palette */
+:root {
+  --tms-green: #4CAF50;
+  --tms-dark-green: #2e7d32;
+  --tms-light-green: #e8f5e9;
+  --tms-orange: #ff9800;
+  --tms-blue: #2196F3;
+}
+
+body {
+  background-color: #fff;
+}
+
+.tms-navbar {
+  background-color: var(--tms-green) !important;
+}
+
+.tms-navbar .navbar-item {
+  color: #fff;
+}
+
+.tms-navbar .navbar-item:hover {
+  background-color: var(--tms-dark-green);
+  color: #fff;
+}
+
+.tms-hero {
+  background-image: url('https://via.placeholder.com/1200x400.png?text=Tourism+Management+System+Header');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  height: 400px;
+}
+
+.tms-card {
+  border-left: 5px solid var(--tms-green);
+  transition: transform 0.3s ease-in-out;
+}
+
+.tms-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.tms-package-image {
+  max-width: 100%;
+  height: 128px;
+  object-fit: cover;
+}
+
+.tms-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--tms-dark-green);
+}
+
+.tms-footer {
+  background-color: #333;
+  color: #fff;
+}
+
+.tms-stats-section {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  padding: 3rem 0;
+}
+
+.tms-stats-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.tms-stats-item .icon {
+  font-size: 3rem;
+  color: var(--tms-green);
+}
+
+.tms-stats-item .is-size-2 {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Styles for "Why Choose Us" section */
+.tms-why-choose-us {
+  padding: 3rem 0;
+}
+
+.tms-why-choose-us-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+
+.tms-why-choose-us-item img {
+  height: 64px;
+  width: 64px;
+  margin-bottom: 1rem;
+}
+
+/* Chat box styling */
+.chat-box {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+}
+.message {
+  border-radius: 15px;
+  padding: 0.75rem 1rem;
+  color: #fff;
+}
